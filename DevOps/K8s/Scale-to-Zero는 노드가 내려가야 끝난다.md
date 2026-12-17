@@ -1,6 +1,6 @@
 ---
 created: '2026-12-17 15:27'
-updated: '2026-12-17 15:27'
+updated: '2026-12-17 15:50'
 tags:
   - til
   - kubernetes
@@ -45,6 +45,7 @@ cold start 시간은 측정하지 않았다. 스크레이프 → 폴링 → 노�
 - [[GPU Scale-to-Zero 패턴]] — 신호 경로, Karpenter 설정, 함정 전체
 - [[KEDA]] — HPA와의 차이, ScaledObject 항목별 의미
 - [[Karpenter Consolidation Long Init Pod]] — consolidation이 노드를 회수하는 조건
+- [[KEDA + Prometheus + Karpenter로 GPU 워커 Scale-to-Zero 구현하기]] — 따라 할 수 있는 구현 순서
 
 ---
 
